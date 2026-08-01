@@ -1,0 +1,21 @@
+OrderID,OrderDate,Region,Product,Category,Quantity,UnitPrice,CustomerType,PaymentMethod
+1001,2025-01-05,Western Cape,Laptop,Electronics,2,8500,New,Card
+1002,2025-01-08,Gauteng,Monitor,Electronics,3,3200,Returning,Card
+1003,2025-01-12,Western Cape,Keyboard,Accessories,5,750,New,Cash
+1004,2025-01-15,KwaZulu-Natal,Laptop,Electronics,1,9200,Returning,EFT
+1005,2025-01-20,Gauteng,Mouse,Accessories,8,450,New,Card
+1006,2025-02-02,Western Cape,Monitor,Electronics,4,3000,Returning,EFT
+1007,2025-02-05,Eastern Cape,Laptop,Electronics,1,8700,New,Card
+1008,2025-02-10,Gauteng,Keyboard,Accessories,6,700,Returning,Cash
+1009,2025-02-14,Western Cape,Mouse,Accessories,10,400,New,Card
+1010,2025-02-18,KwaZulu-Natal,Monitor,Electronics,2,3100,Returning,EFT
+1011,2025-03-03,Gauteng,Laptop,Electronics,2,8800,Returning,Card
+1012,2025-03-07,Western Cape,Keyboard,Accessories,7,720,New,Cash
+1013,2025-03-12,Eastern Cape,Mouse,Accessories,12,420,Returning,Card
+1014,2025-03-18,Gauteng,Monitor,Electronics,3,3150,New,EFT
+1015,2025-03-22,Western Cape,Laptop,Electronics,1,9000,Returning,Card
+1016,2025-04-01,KwaZulu-Natal,Keyboard,Accessories,4,680,New,Cash
+1017,2025-04-05,Gauteng,Mouse,Accessories,9,430,Returning,Card
+1018,2025-04-10,Western Cape,Monitor,Electronics,3,3050,New,EFT
+1019,2025-04-15,Eastern Cape,Laptop,Electronics,2,8600,Returning,Card
+1020,2025-04-20,Gauteng,Keyboard,Accessories,5,710,New,Cash
