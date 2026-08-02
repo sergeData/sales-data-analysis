@@ -90,6 +90,26 @@ Future versions of this project could include:
 - Larger real-world datasets
 
 ---
+## Revenue by Product
+
+![Revenue by Product](images/revenue_by_product.png)
+
+## Revenue by Region
+
+![Revenue by Region](images/revenue_by_region.png)
+
+## Monthly Revenue Trend
+
+![Monthly Revenue Trend](images/monthly_revenue_trend.png)
+
+
+## Payment Revenue
+
+![Payment Revenue](images/payment_revenue.png)
+
+## Revenue by Customer
+
+![Revenue by Customer](images/revenue_by_customer.png)
 
 ## Author
 
